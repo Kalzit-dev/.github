@@ -11,16 +11,16 @@
 
 <p align="center">
   <a href="https://kalzit.dev/"><img src="https://img.shields.io/badge/website-kalzit.dev-2a2520" alt="Website: kalzit.dev"></a>
-  <a href="https://github.com/MouseWerk/Kalzit/releases/latest"><img src="https://img.shields.io/github/v/release/MouseWerk/Kalzit?label=release&color=2a2520" alt="Latest release"></a>
+  <a href="https://github.com/Kalzit-dev/Kalzit/releases/latest"><img src="https://img.shields.io/github/v/release/Kalzit-dev/Kalzit?label=release&color=2a2520" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/license-AGPL--3.0-2a2520" alt="License: AGPL-3.0">
   <img src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-2a2520" alt="Platforms: Windows and Linux">
 </p>
 
 <p align="center">
   <a href="https://kalzit.dev/">Website</a> ·
-  <a href="https://github.com/MouseWerk/Kalzit/releases/latest">Download</a> ·
-  <a href="https://github.com/MouseWerk/Kalzit/blob/main/docs/guide/README.md">User guide</a> ·
-  <a href="https://github.com/MouseWerk/Kalzit">Source code</a>
+  <a href="https://github.com/Kalzit-dev/Kalzit/releases/latest">Download</a> ·
+  <a href="https://github.com/Kalzit-dev/Kalzit/blob/main/docs/guide/README.md">User guide</a> ·
+  <a href="https://github.com/Kalzit-dev/Kalzit">Source code</a>
 </p>
 
 <p align="center">
@@ -83,20 +83,20 @@ is no cloud offering.
 
 **Sources:** PostgreSQL, MySQL and MariaDB, SQL Server, SQLite, ClickHouse, MongoDB, Neo4j,
 Memgraph, TigerGraph, Prometheus, InfluxDB, Elasticsearch and OpenSearch, Tempo and Jaeger, and
-more; the [user guide](https://github.com/MouseWerk/Kalzit/blob/main/docs/guide/README.md) lists
+more; the [user guide](https://github.com/Kalzit-dev/Kalzit/blob/main/docs/guide/README.md) lists
 them all.
 
 ## Repositories
 
 | Repository | What it holds |
 | --- | --- |
-| [Kalzit](https://github.com/MouseWerk/Kalzit) | Server (Rust) and web interface (React), releases, user guide |
-| [kalzit-plugins](https://github.com/MouseWerk/kalzit-plugins) | Registry of community plugins and the signed plugin catalog |
-| [kalzit-visual](https://github.com/MouseWerk/kalzit-visual) | Reference screenshots for Kalzit's visual comparison |
+| [Kalzit](https://github.com/Kalzit-dev/Kalzit) | Server (Rust) and web interface (React), releases, user guide |
+| [kalzit-plugins](https://github.com/Kalzit-dev/kalzit-plugins) | Registry of community plugins and the signed plugin catalog |
+| [kalzit-visual](https://github.com/Kalzit-dev/kalzit-visual) | Reference screenshots for Kalzit's visual comparison |
 
 ## Get involved
 
 - Questions, bugs and ideas: open an issue in the repository it concerns.
-- Contributions: read [CONTRIBUTING](https://github.com/MouseWerk/Kalzit/blob/main/CONTRIBUTING.md) first.
+- Contributions: read [CONTRIBUTING](https://github.com/Kalzit-dev/Kalzit/blob/main/CONTRIBUTING.md) first.
 - Security problems: report them privately as described in the
-  [security policy](https://github.com/MouseWerk/Kalzit/security/policy), never in a public issue.
+  [security policy](https://github.com/Kalzit-dev/Kalzit/security/policy), never in a public issue.
